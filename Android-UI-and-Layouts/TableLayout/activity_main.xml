@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:stretchColumns="1">
+
+    <TableRow>
+        <TextView
+            android:text="Name"
+            android:padding="10dp" />
+        <TextView
+            android:text="Khalid"
+            android:padding="10dp" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:text="Course"
+            android:padding="10dp" />
+        <TextView
+            android:text="CSE"
+            android:padding="10dp" />
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/button1"
+            android:text="Click Me" />
+    </TableRow>
+</TableLayout>
