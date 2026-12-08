@@ -1,0 +1,242 @@
+﻿ANDROID PROGRAMMING - FINAL STRUCTURE REPORT
+Generated: 12/08/2026 15:38:22
+============================================================
+
+CATEGORY: Activity-and-Intent
+Practical folders: 4
+
+  Activity-Lifecycle
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Explicit-Intents
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Implicit-Intents
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Intent-Objects
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+CATEGORY: Android-UI-and-Layouts
+Practical folders: 11
+
+  Android-Resources
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Button
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  EditText
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  FrameLayout
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ImageView
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  LinearLayout
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  RelativeLayout
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  TableLayout
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  TextView
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  UI-Design-Using-XML
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  View-and-ViewGroup
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+CATEGORY: Application-Deployment
+Practical folders: 2
+
+  Deploying-APK-Files
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Publishing-Android-Applications
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+CATEGORY: Event-Handling-and-UI-Controls
+Practical folders: 15
+
+  Analog-Clock
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Applications-Using-UI-Controls
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Button
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  CheckBox
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  DatePicker
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Digital-Clock
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  EditText
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ListView
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ProgressBar
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  RadioButton
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Spinner
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  TextBox
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  TimePicker
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Toast
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ToggleButton
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+CATEGORY: Images-and-Dialogs
+Practical folders: 4
+
+  AlertDialog
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ImageButton
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ImageSwitcher
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  ImageView
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+CATEGORY: Menus
+Practical folders: 3
+
+  Context-Menu
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Options-Menu
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+  Popup-Menu
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+CATEGORY: SQLite-Database
+Practical folders: 1
+
+  CRUD-Operations
+    [OK] MainActivity.java
+    [OK] activity_main.xml
+    [OK] README.md
+
+============================================================
+SQLITE VERIFICATION
+[OK] CRUD-Operations exists
+[OK] MainActivity.java
+[OK] activity_main.xml
+[OK] README.md
+[OK] No old SQLite practical folders remain
+
+============================================================
+FINAL SUMMARY
+Remaining categories: 7
+Total practical folders: 40
+Total files: 172
+Empty folders: 0
+
+No files or folders were modified.
+No Git commands were executed.

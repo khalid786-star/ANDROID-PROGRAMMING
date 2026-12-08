@@ -4,18 +4,36 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:padding="20dp">
+    android:padding="24dp">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Application Deployment"
-        android:textSize="24sp" />
+        android:text="Deploying APK Files"
+        android:textSize="26sp"
+        android:textStyle="bold" />
 
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Learn how to prepare and distribute Android applications."
-        android:textSize="18sp"
-        android:layout_marginTop="16dp" />
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="APK is the Android application package used to install an application."
+        android:textSize="17sp" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Show Deployment Information"
+        android:onClick="fun" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:textSize="18sp" />
+
 </LinearLayout>

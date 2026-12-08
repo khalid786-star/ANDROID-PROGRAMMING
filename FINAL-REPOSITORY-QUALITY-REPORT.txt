@@ -1,0 +1,25 @@
+﻿ANDROID PROGRAMMING - FINAL QUALITY REPORT
+Generated: 12/08/2026 15:43:54
+==========================================
+Categories: 7
+Practical folders: 40
+Java files checked: 40
+XML files checked: 40
+README files checked: 40
+Missing required files: 0
+Duplicate practical names: 3
+Checks passed: 304
+Items requiring review: 46
+
+DUPLICATE PRACTICAL NAMES
+Button appears 2 times:
+  D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\Button
+  D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Button
+EditText appears 2 times:
+  D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\EditText
+  D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\EditText
+ImageView appears 2 times:
+  D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\ImageView
+  D:\ANDROID-PROGRAMMING\Images-and-Dialogs\ImageView
+
+ISSUES

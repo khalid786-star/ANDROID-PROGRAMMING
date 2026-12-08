@@ -1,38 +1,26 @@
-﻿package com.example.androidpracticals;
+﻿package com.example.deployingapkfiles;
 
-import android.app.Activity;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.TextView;
-import android.widget.LinearLayout;
-import android.widget.Button;
 import android.widget.Toast;
+import androidx.appcompat.app.AppCompatActivity;
 
-public class MainActivity extends Activity {
+public class MainActivity extends AppCompatActivity {
+
+    TextView textView;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
 
-        LinearLayout layout = new LinearLayout(this);
-        layout.setOrientation(LinearLayout.VERTICAL);
-        layout.setPadding(24, 24, 24, 24);
+        textView = findViewById(R.id.textView);
+    }
 
-        TextView title = new TextView(this);
-        title.setText("Deploying APK Files");
-        title.setTextSize(24);
-        layout.addView(title);
-
-        TextView info = new TextView(this);
-        info.setText("An APK file is used to install an Android application on a device.");
-        info.setTextSize(18);
-        layout.addView(info);
-
-        Button button = new Button(this);
-        button.setText("Show Steps");
-        button.setOnClickListener(v ->
-            Toast.makeText(this, "Refer to the README file for steps.", Toast.LENGTH_LONG).show()
-        );
-        layout.addView(button);
-
-        setContentView(layout);
+    public void fun(View view) {
+        textView.setText("APK deployment process completed.");
+        Toast.makeText(this, "APK Information Displayed",
+                Toast.LENGTH_SHORT).show();
     }
 }

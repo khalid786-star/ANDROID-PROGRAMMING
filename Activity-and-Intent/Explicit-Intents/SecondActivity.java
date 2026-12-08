@@ -1,12 +1,13 @@
-﻿package com.example.androidpracticals;
+﻿package com.example.explicitintent;
 
-import android.app.Activity;
 import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity;
 
-public class SecondActivity extends Activity {
+public class SecondActivity extends AppCompatActivity {
 
-    protected void onCreate(Bundle b) {
-        super.onCreate(b);
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_second);
     }
 }

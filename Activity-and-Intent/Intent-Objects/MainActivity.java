@@ -1,24 +1,22 @@
-﻿package com.example.androidpracticals;
+﻿package com.example.intentobjects;
 
-import android.app.Activity;
-import android.os.Bundle;
 import android.content.Intent;
 import android.net.Uri;
-import android.widget.Button;
+import android.os.Bundle;
+import android.view.View;
+import androidx.appcompat.app.AppCompatActivity;
 
-public class MainActivity extends Activity {
+public class MainActivity extends AppCompatActivity {
 
-    protected void onCreate(Bundle b) {
-        super.onCreate(b);
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+    }
 
-        Button btn = findViewById(R.id.button);
-
-        btn.setOnClickListener(v -> {
-            Intent i = new Intent();
-            i.setAction(Intent.ACTION_VIEW);
-            i.setData(Uri.parse("https://www.google.com"));
-            startActivity(i);
-        });
+    public void fun(View view) {
+        Intent intent = new Intent(Intent.ACTION_VIEW);
+        intent.setData(Uri.parse("https://www.google.com"));
+        startActivity(intent);
     }
 }

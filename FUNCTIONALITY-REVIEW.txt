@@ -1,0 +1,2162 @@
+﻿ANDROID PROGRAMMING - FUNCTIONALITY SOURCE REVIEW
+Generated: 12/08/2026 15:10:21
+
+==================================================
+FOLDER: Event-Handling-and-UI-Controls
+==================================================
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Analog-Clock\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Analog Clock"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <AnalogClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Analog-Clock\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Analog-Clock\README.md
+--------------------------------------------------
+# 📱 Analog Clock
+
+## 🎯 Objective
+Displays an analog clock using the Android AnalogClock widget.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Analog Clock control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+AnalogClock, Android Widgets, XML Layouts
+
+## ▶️ Expected Output
+The application displays a Analog Clock interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Analog Clock widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Applications-Using-UI-Controls\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Using UI Controls"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Select your details:" android:textSize="18sp" /><EditText android:id="@+id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your name" /><CheckBox android:id="@+id/checkBox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="I agree" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Submit" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Applications-Using-UI-Controls\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Applications-Using-UI-Controls\README.md
+--------------------------------------------------
+# 📱 Application Using UI Controls
+
+## 🎯 Objective
+Combines multiple Android UI controls in one application screen.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Application Using UI Controls control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+TextView, EditText, CheckBox, Button, Event Handling
+
+## ▶️ Expected Output
+The application displays a Application Using UI Controls interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Application Using UI Controls widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Button\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Button"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Click Me" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Button\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Button\README.md
+--------------------------------------------------
+# 📱 Button
+
+## 🎯 Objective
+Demonstrates button click event handling.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Button control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+Button, OnClick, Event Handling
+
+## ▶️ Expected Output
+The application displays a Button interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Button widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\CheckBox\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CheckBox"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <CheckBox android:id="@+id/checkBox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Accept Terms and Conditions" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Submit" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\CheckBox\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\CheckBox\README.md
+--------------------------------------------------
+# 📱 CheckBox
+
+## 🎯 Objective
+Demonstrates selecting and checking a CheckBox.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the CheckBox control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+CheckBox, isChecked(), Button Click
+
+## ▶️ Expected Output
+The application displays a CheckBox interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android CheckBox widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\DatePicker\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date Picker"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <DatePicker android:id="@+id/datePicker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:calendarViewShown="true" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Selected Date" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\DatePicker\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\DatePicker\README.md
+--------------------------------------------------
+# 📱 Date Picker
+
+## 🎯 Objective
+Allows the user to select a date.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Date Picker control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+DatePicker, Date Selection, Event Handling
+
+## ▶️ Expected Output
+The application displays a Date Picker interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Date Picker widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Digital-Clock\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Digital Clock"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextClock android:layout_width="match_parent" android:layout_height="wrap_content" android:format12Hour="hh:mm:ss a" android:format24Hour="HH:mm:ss" android:textSize="32sp" android:gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Digital-Clock\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Digital-Clock\README.md
+--------------------------------------------------
+# 📱 Digital Clock
+
+## 🎯 Objective
+Displays the current time in digital format using TextClock.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Digital Clock control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+TextClock, Digital Time Display, Android Widgets
+
+## ▶️ Expected Output
+The application displays a Digital Clock interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Digital Clock widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\EditText\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EditText"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <EditText android:id="@+id/editText" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your text" android:inputType="text" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Display Text" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\EditText\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\EditText\README.md
+--------------------------------------------------
+# 📱 EditText
+
+## 🎯 Objective
+Accepts text input from the user.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the EditText control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+EditText, Text Input, getText()
+
+## ▶️ Expected Output
+The application displays a EditText interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android EditText widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ListView\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ListView"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <ListView android:id="@+id/listView" android:layout_width="match_parent" android:layout_height="220dp" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Message" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ListView\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ListView\README.md
+--------------------------------------------------
+# 📱 ListView
+
+## 🎯 Objective
+Demonstrates the ListView widget and its layout.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the ListView control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+ListView, Adapter, Android Widgets
+
+## ▶️ Expected Output
+The application displays a ListView interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android ListView widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ProgressBar\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Progress Bar"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <ProgressBar android:id="@+id/progressBar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="50" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Progress" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ProgressBar\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ProgressBar\README.md
+--------------------------------------------------
+# 📱 Progress Bar
+
+## 🎯 Objective
+Displays progress using a horizontal ProgressBar.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Progress Bar control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+ProgressBar, Progress, Android Widgets
+
+## ▶️ Expected Output
+The application displays a Progress Bar interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Progress Bar widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\RadioButton\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Radio Button"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <RadioGroup android:id="@+id/radioGroup" android:layout_width="match_parent" android:layout_height="wrap_content"><RadioButton android:id="@+id/radioOne" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Java" /><RadioButton android:id="@+id/radioTwo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Python" /></RadioGroup><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Submit Choice" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\RadioButton\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\RadioButton\README.md
+--------------------------------------------------
+# 📱 Radio Button
+
+## 🎯 Objective
+Allows the user to select one option from a group.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Radio Button control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+RadioButton, RadioGroup, isChecked()
+
+## ▶️ Expected Output
+The application displays a Radio Button interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Radio Button widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Spinner\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Spinner"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <Spinner android:id="@+id/spinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@android:array/emailAddressTypes" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Selection" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Spinner\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Spinner\README.md
+--------------------------------------------------
+# 📱 Spinner
+
+## 🎯 Objective
+Demonstrates selecting an item from a drop-down list.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Spinner control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+Spinner, ArrayAdapter, Selection
+
+## ▶️ Expected Output
+The application displays a Spinner interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Spinner widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\TextBox\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Text Box"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <EditText android:id="@+id/textBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter a message" android:inputType="textMultiLine" android:minLines="3" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Display Message" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\TextBox\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\TextBox\README.md
+--------------------------------------------------
+# 📱 Text Box
+
+## 🎯 Objective
+Demonstrates entering text in a multi-line text box.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Text Box control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+EditText, Multi-line Input, TextView
+
+## ▶️ Expected Output
+The application displays a Text Box interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Text Box widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\TimePicker\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Time Picker"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TimePicker android:id="@+id/timePicker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:timePickerMode="clock" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Selected Time" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\TimePicker\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\TimePicker\README.md
+--------------------------------------------------
+# 📱 Time Picker
+
+## 🎯 Objective
+Allows the user to select a time.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Time Picker control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+TimePicker, Time Selection, Event Handling
+
+## ▶️ Expected Output
+The application displays a Time Picker interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Time Picker widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Toast\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Toast Message"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show Toast" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Toast\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\Toast\README.md
+--------------------------------------------------
+# 📱 Toast Message
+
+## 🎯 Objective
+Displays a short notification using Toast.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Toast Message control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+Toast, makeText(), show()
+
+## ▶️ Expected Output
+The application displays a Toast Message interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Toast Message widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ToggleButton\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Toggle Button"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <ToggleButton android:id="@+id/toggleButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textOn="ON" android:textOff="OFF" /><Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Check Status" android:onClick="fun" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ToggleButton\MainActivity.java
+--------------------------------------------------
+package com.example.eventhandling;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.*;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
+
+    public void fun(View view) {
+        Toast.makeText(this,
+                "Button clicked successfully!",
+                Toast.LENGTH_SHORT).show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Event-Handling-and-UI-Controls\ToggleButton\README.md
+--------------------------------------------------
+# 📱 Toggle Button
+
+## 🎯 Objective
+Demonstrates switching between ON and OFF states.
+
+## 📂 Files
+
+| File | Description |
+|---|---|
+| MainActivity.java | Java activity and event handling |
+| activity_main.xml | User interface design |
+
+## ⚙️ How It Works
+1. Launch the Android application.
+2. View and interact with the Toggle Button control.
+3. Use the available button to trigger the demonstration event.
+4. A Toast message confirms the button click.
+
+## 🧠 Concepts Used
+ToggleButton, isChecked(), Event Handling
+
+## ▶️ Expected Output
+The application displays a Toggle Button interface. The button displays a confirmation Toast when clicked.
+
+## 📚 Learning Outcome
+Understand the purpose and basic use of the Android Toggle Button widget.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+==================================================
+FOLDER: Menus
+==================================================
+
+--------------------------------------------------
+FILE: Menus\Context-Menu\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Context Menu Example"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Long press this text to open the Context Menu."
+        android:textSize="18sp"
+        android:gravity="center"
+        android:padding="30dp"
+        android:background="#EEEEEE" />
+
+</LinearLayout>
+
+
+--------------------------------------------------
+FILE: Menus\Context-Menu\MainActivity.java
+--------------------------------------------------
+package com.example.contextmenu;
+
+import android.os.Bundle;
+import android.view.ContextMenu;
+import android.view.MenuItem;
+import android.view.View;
+import android.widget.TextView;
+import android.widget.Toast;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    TextView textView;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        textView = findViewById(R.id.textView);
+
+        registerForContextMenu(textView);
+    }
+
+    @Override
+    public void onCreateContextMenu(ContextMenu menu, View view,
+                                    ContextMenu.ContextMenuInfo menuInfo) {
+        super.onCreateContextMenu(menu, view, menuInfo);
+
+        getMenuInflater().inflate(R.menu.menu, menu);
+    }
+
+    @Override
+    public boolean onContextItemSelected(MenuItem item) {
+
+        int id = item.getItemId();
+
+        if (id == R.id.menu_edit) {
+            textView.setText("Edit option selected.");
+            return true;
+
+        } else if (id == R.id.menu_delete) {
+            textView.setText("Delete option selected.");
+            return true;
+        }
+
+        return super.onContextItemSelected(item);
+    }
+}
+
+
+--------------------------------------------------
+FILE: Menus\Context-Menu\README.md
+--------------------------------------------------
+# 🖱️ Context Menu
+
+## 🎯 Objective
+To create a Context Menu that appears when the user long-presses a view.
+
+## 📂 Files
+- `MainActivity.java` – Registers the view and handles menu selection.
+- `activity_main.xml` – Defines the TextView used for the long press.
+- `res/menu/menu.xml` – Defines the Context Menu items.
+
+## ⚙️ How It Works
+1. Launch the application.
+2. Long-press the displayed text.
+3. The Context Menu appears.
+4. Select Edit or Delete.
+5. The displayed text changes according to the selected option.
+
+## ▶️ Expected Output
+A Context Menu with Edit and Delete options appears after a long press.
+
+## 🧠 Concepts Used
+- Context Menu
+- registerForContextMenu()
+- onCreateContextMenu()
+- onContextItemSelected()
+- MenuInflater
+
+## 📚 Learning Outcome
+Understand how to create and handle a Context Menu for an Android view.
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Menus\Context-Menu\res\menu\menu.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_edit"
+        android:title="Edit" />
+
+    <item
+        android:id="@+id/menu_delete"
+        android:title="Delete" />
+
+</menu>
+
+
+--------------------------------------------------
+FILE: Menus\Options-Menu\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Options Menu Example"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Open the three-dot menu to select an option."
+        android:textSize="17sp"
+        android:gravity="center"
+        android:padding="16dp" />
+
+</LinearLayout>
+
+
+--------------------------------------------------
+FILE: Menus\Options-Menu\MainActivity.java
+--------------------------------------------------
+package com.example.optionsmenu;
+
+import android.os.Bundle;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.widget.TextView;
+import android.widget.Toast;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    TextView textView;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        textView = findViewById(R.id.textView);
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.menu, menu);
+        return true;
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+
+        int id = item.getItemId();
+
+        if (id == R.id.menu_home) {
+            textView.setText("Home option selected.");
+            return true;
+
+        } else if (id == R.id.menu_settings) {
+            textView.setText("Settings option selected.");
+            return true;
+
+        } else if (id == R.id.menu_exit) {
+            finish();
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
+    }
+}
+
+
+--------------------------------------------------
+FILE: Menus\Options-Menu\README.md
+--------------------------------------------------
+# 📋 Options Menu
+
+## 🎯 Objective
+To create an Options Menu with multiple items in an Android application.
+
+## 📂 Files
+- `MainActivity.java` – Creates the Options Menu and handles selections.
+- `activity_main.xml` – Defines the application screen.
+- `res/menu/menu.xml` – Defines the menu items.
+
+## ⚙️ How It Works
+1. Launch the application.
+2. Open the three-dot Options Menu in the app bar.
+3. Select Home, Settings or Exit.
+4. The selected action is performed.
+
+## ▶️ Expected Output
+An Options Menu containing Home, Settings and Exit items.
+
+## 🧠 Concepts Used
+- Options Menu
+- onCreateOptionsMenu()
+- onOptionsItemSelected()
+- MenuInflater
+- MenuItem
+- XML Menu Resource
+
+## 📚 Learning Outcome
+Understand how to create and handle an Android Options Menu.
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Menus\Options-Menu\res\menu\menu.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/menu_settings"
+        android:title="Settings" />
+
+    <item
+        android:id="@+id/menu_exit"
+        android:title="Exit" />
+
+</menu>
+
+
+--------------------------------------------------
+FILE: Menus\Popup-Menu\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Popup Menu Example"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Open Popup Menu"
+        android:onClick="fun" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select an option from the Popup Menu."
+        android:textSize="17sp"
+        android:gravity="center"
+        android:padding="20dp" />
+
+</LinearLayout>
+
+
+--------------------------------------------------
+FILE: Menus\Popup-Menu\MainActivity.java
+--------------------------------------------------
+package com.example.popupmenu;
+
+import android.os.Bundle;
+import android.view.MenuItem;
+import android.view.View;
+import android.widget.Button;
+import android.widget.PopupMenu;
+import android.widget.TextView;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    TextView textView;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        textView = findViewById(R.id.textView);
+    }
+
+    public void fun(View view) {
+
+        PopupMenu popupMenu = new PopupMenu(this, view);
+
+        popupMenu.getMenuInflater().inflate(
+                R.menu.menu, popupMenu.getMenu());
+
+        popupMenu.setOnMenuItemClickListener(item -> {
+
+            int id = item.getItemId();
+
+            if (id == R.id.menu_profile) {
+                textView.setText("Profile selected.");
+                return true;
+
+            } else if (id == R.id.menu_help) {
+                textView.setText("Help selected.");
+                return true;
+            }
+
+            return false;
+        });
+
+        popupMenu.show();
+    }
+}
+
+
+--------------------------------------------------
+FILE: Menus\Popup-Menu\README.md
+--------------------------------------------------
+# 📌 Popup Menu
+
+## 🎯 Objective
+To create a Popup Menu that appears when a button is clicked.
+
+## 📂 Files
+- `MainActivity.java` – Creates and handles the Popup Menu.
+- `activity_main.xml` – Defines the button and output TextView.
+- `res/menu/menu.xml` – Defines the Popup Menu items.
+
+## ⚙️ How It Works
+1. Launch the application.
+2. Click Open Popup Menu.
+3. A Popup Menu appears near the button.
+4. Select Profile or Help.
+5. The selected option is displayed on the screen.
+
+## ▶️ Expected Output
+A Popup Menu containing Profile and Help options.
+
+## 🧠 Concepts Used
+- PopupMenu
+- MenuInflater
+- setOnMenuItemClickListener()
+- show()
+- MenuItem
+
+## 📚 Learning Outcome
+Understand how to create and handle Popup Menus in Android applications.
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+
+--------------------------------------------------
+FILE: Menus\Popup-Menu\res\menu\menu.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_profile"
+        android:title="Profile" />
+
+    <item
+        android:id="@+id/menu_help"
+        android:title="Help" />
+
+</menu>
+
+
+==================================================
+FOLDER: SQLite-Database\Database-Application
+==================================================
+
+--------------------------------------------------
+FILE: SQLite-Database\Database-Application\activity_main.xml
+--------------------------------------------------
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SQLite Database Practical"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter student name"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/ageInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter student age"
+            android:inputType="number" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Perform Operation"
+            android:onClick="fun" />
+
+        <TextView
+            android:id="@+id/outputText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Output appears here."
+            android:textSize="16sp"
+            android:padding="16dp" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+--------------------------------------------------
+FILE: SQLite-Database\Database-Application\MainActivity.java
+--------------------------------------------------
+package com.example.sqlitedatabase;
+
+import android.os.Bundle;
+import android.view.View;
+import android.widget.EditText;
+import android.widget.TextView;
+import android.database.Cursor;
+import android.content.ContentValues;
+import android.database.sqlite.SQLiteDatabase;
+import android.database.sqlite.SQLiteOpenHelper;
+import android.widget.Toast;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    EditText nameInput, ageInput;
+    TextView outputText;
+    DBHelper dbHelper;
+
+    static class Contract {
+        static final String TABLE_NAME = "students";
+        static final String COLUMN_ID = "id";
+        static final String COLUMN_NAME = "name";
+        static final String COLUMN_AGE = "age";
+    }
+
+    static class DBHelper extends SQLiteOpenHelper {
+
+        private static final String DATABASE_NAME = "College.db";
+        private static final int DATABASE_VERSION = 1;
+
+        DBHelper(MainActivity context) {
+            super(context, DATABASE_NAME, null, DATABASE_VERSION);
+        }
+
+        @Override
+        public void onCreate(SQLiteDatabase db) {
+            String query = "CREATE TABLE " + Contract.TABLE_NAME + " (" +
+                    Contract.COLUMN_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                    Contract.COLUMN_NAME + " TEXT, " +
+                    Contract.COLUMN_AGE + " INTEGER)";
+            db.execSQL(query);
+        }
+
+        @Override
+        public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
+            db.execSQL("DROP TABLE IF EXISTS " + Contract.TABLE_NAME);
+            onCreate(db);
+        }
+    }
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        nameInput = findViewById(R.id.nameInput);
+        ageInput = findViewById(R.id.ageInput);
+        outputText = findViewById(R.id.outputText);
+
+        dbHelper = new DBHelper(this);
+    }
+
+    public void fun(View view) {
+
+        String name = nameInput.getText().toString().trim();
+        String ageText = ageInput.getText().toString().trim();
+        if (name.isEmpty() || ageText.isEmpty()) {
+            outputText.setText("Enter student name and age.");
+            return;
+        }
+
+        int age = Integer.parseInt(ageText);
+
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+
+        ContentValues values = new ContentValues();
+        values.put(Contract.COLUMN_NAME, name);
+        values.put(Contract.COLUMN_AGE, age);
+
+        long id = db.insert(Contract.TABLE_NAME, null, values);
+
+        Cursor cursor = db.query(
+                Contract.TABLE_NAME,
+                null,
+                null,
+                null,
+                null,
+                null,
+                Contract.COLUMN_ID + " DESC"
+        );
+
+        StringBuilder result = new StringBuilder();
+
+        if (id != -1) {
+            result.append("Student inserted successfully.\n\n");
+        } else {
+            result.append("Insert failed.\n\n");
+        }
+
+        result.append("STUDENT RECORDS\n\n");
+
+        while (cursor.moveToNext()) {
+            result.append("ID: ")
+                    .append(cursor.getInt(0))
+                    .append("\nName: ")
+                    .append(cursor.getString(1))
+                    .append("\nAge: ")
+                    .append(cursor.getInt(2))
+                    .append("\n\n");
+        }
+
+        cursor.close();
+        db.close();
+
+        outputText.setText(result.toString());
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (dbHelper != null) {
+            dbHelper.close();
+        }
+        super.onDestroy();
+    }
+}
+
+
+--------------------------------------------------
+FILE: SQLite-Database\Database-Application\README.md
+--------------------------------------------------
+# 🗄️ SQLite Database Application
+
+## 🎯 Objective
+To develop a simple student database application demonstrating insert, retrieve, update and delete operations.
+
+## 📂 Files
+| File | Description |
+|---|---|
+| MainActivity.java | Java code for the SQLite practical |
+| activity_main.xml | User interface for entering and displaying data |
+
+## ⚙️ Database Details
+- Database name: College.db
+- Table name: students
+- Columns: id, 
+ame, ge
+
+## ⚙️ How It Works
+1. Launch the application.
+2. Enter the required student details if needed.
+3. Click **Perform Operation**.
+4. View the result displayed on the screen.
+
+## 🧠 Concepts Used
+SQLiteOpenHelper, ContentValues, Cursor, INSERT, SELECT, UPDATE, DELETE
+
+## 📚 Learning Outcome
+Understand the implementation of SQLite Database Application using Android SQLite database APIs.
+
+## 📝 Note
+The database is created automatically when the application first opens it. Other SQLite practicals use the same database structure for learning purposes. Each practical should be tested independently.
+
+---
+*Android Programming Practical | Diploma Level*
+
+---
+
+## 📸 Output Screenshot
+
+Run the practical in Android Studio and add your actual emulator screenshot here.
+
+<!-- Add your real screenshot when available. -->
+
+

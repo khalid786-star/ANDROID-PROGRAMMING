@@ -1,0 +1,947 @@
+﻿ANDROID PROGRAMMING - COMPLETE REPOSITORY AUDIT
+Date: 2026-12-08 15:30:21
+Repository: D:\ANDROID-PROGRAMMING
+=================================================================
+
+TOTAL PRACTICAL FOLDERS FOUND: 53
+=================================================================
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Activity-and-Intent\Activity-Lifecycle
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Activity-and-Intent\Explicit-Intents
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 2
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Valid XML: activity_second.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Activity-and-Intent\Implicit-Intents
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Activity-and-Intent\Intent-Objects
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-File-Storage\Internal-File-Storage
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: editText
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: read
+[OK] XML click handler exists in Java: save
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-Services-and-Communication\MediaPlayer-Class
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: pausebtn
+[OK] Java XML ID matched: playbtn
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-Services-and-Communication\SMSManager-Class
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: message
+[OK] Java XML ID matched: phone
+[OK] Java XML ID matched: sendbtn
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\Android-Resources
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Valid XML: strings.xml
+[OK] Java XML ID matched: textView
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\Button
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\EditText
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: editText
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\FrameLayout
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\ImageView
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\LinearLayout
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\RelativeLayout
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\TableLayout
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\TextView
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\UI-Design-Using-XML
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: editText
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Android-UI-and-Layouts\View-and-ViewGroup
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Application-Components\Activities
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 2
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Valid XML: activity_second.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Application-Components\Broadcast-Receivers
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 2
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Application-Components\Services
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 2
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: start
+[OK] XML click handler exists in Java: stop
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Application-Deployment\Deploying-APK-Files
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Application-Deployment\Publishing-Android-Applications
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Analog-Clock
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Applications-Using-UI-Controls
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: checkBox
+[OK] Java XML ID matched: nameInput
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Button
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\CheckBox
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: checkBox
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\DatePicker
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: datePicker
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Digital-Clock
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\EditText
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: editText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\ListView
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: listView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\ProgressBar
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: progressBar
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\RadioButton
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: radioGroup
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Spinner
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: spinner
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\TextBox
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: textBox
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\TimePicker
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: timePicker
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\Toast
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Event-Handling-and-UI-Controls\ToggleButton
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: toggleButton
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Images-and-Dialogs\AlertDialog
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Images-and-Dialogs\ImageButton
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Images-and-Dialogs\ImageSwitcher
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: imageSwitcher
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Images-and-Dialogs\ImageView
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Menus\Context-Menu
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Valid XML: menu.xml
+[OK] Java XML ID matched: menu_delete
+[OK] Java XML ID matched: menu_edit
+[OK] Java XML ID matched: textView
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Menus\Options-Menu
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Valid XML: menu.xml
+[OK] Java XML ID matched: menu_exit
+[OK] Java XML ID matched: menu_home
+[OK] Java XML ID matched: menu_settings
+[OK] Java XML ID matched: textView
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\Menus\Popup-Menu
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Valid XML: menu.xml
+[OK] Java XML ID matched: menu_help
+[OK] Java XML ID matched: menu_profile
+[OK] Java XML ID matched: textView
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Contract-Class
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Create-Database
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Database-Application
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[OK] README contains: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: delbtn
+[OK] Java XML ID matched: disbtn
+[OK] Java XML ID matched: et1
+[OK] Java XML ID matched: et2
+[OK] Java XML ID matched: et3
+[OK] Java XML ID matched: insbtn
+[OK] Java XML ID matched: tv
+[OK] Java XML ID matched: upbtn
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Database-Schema
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Delete-Records
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Insert-Records
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Retrieve-Records
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+PRACTICAL: D:\ANDROID-PROGRAMMING\SQLite-Database\Update-Records
+-----------------------------------------------------------------
+[OK] MainActivity.java exists
+[OK] activity_main.xml exists
+[OK] README.md exists
+[OK] README contains: Objective
+[OK] README contains: Files
+[CHECK] README may be missing section: Expected Output
+[OK] README contains: Screenshot
+[CHECK] README may be missing Common Errors/Troubleshooting
+[OK] Java source file(s) found: 1
+[OK] Java references activity_main layout
+[OK] Valid XML: activity_main.xml
+[OK] Java XML ID matched: ageInput
+[OK] Java XML ID matched: nameInput
+[OK] Java XML ID matched: outputText
+[OK] XML click handler exists in Java: fun
+[OK] Java package declaration found
+
+=================================================================
+TOP-LEVEL CATEGORY OVERVIEW
+=================================================================
+Activity-and-Intent : 4 practical folders
+Android-File-Storage : 1 practical folders
+Android-Services-and-Communication : 2 practical folders
+Android-UI-and-Layouts : 11 practical folders
+Application-Components : 3 practical folders
+Application-Deployment : 2 practical folders
+Event-Handling-and-UI-Controls : 15 practical folders
+Images-and-Dialogs : 4 practical folders
+Menus : 3 practical folders
+SQLite-Database : 8 practical folders
+
+=================================================================
+AUDIT SUMMARY
+=================================================================
+Practical folders scanned: 53
+Checks passed: 693
+Items requiring review: 60
+
+IMPORTANT:
+This is a static source audit, not an Android compilation test.
+Some ID warnings may be false positives when IDs are defined
+in layouts outside the practical folder.
+No source files were modified by this audit.
+No Git commands were executed.

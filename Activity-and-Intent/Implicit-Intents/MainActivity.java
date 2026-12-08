@@ -1,23 +1,22 @@
-﻿package com.example.androidpracticals;
+﻿package com.example.implicitintents;
 
-import android.app.Activity;
-import android.os.Bundle;
 import android.content.Intent;
 import android.net.Uri;
-import android.widget.Button;
+import android.os.Bundle;
+import android.view.View;
+import androidx.appcompat.app.AppCompatActivity;
 
-public class MainActivity extends Activity {
+public class MainActivity extends AppCompatActivity {
 
-    protected void onCreate(Bundle b) {
-        super.onCreate(b);
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+    }
 
-        Button btn = findViewById(R.id.button);
-
-        btn.setOnClickListener(v -> {
-            Intent i = new Intent(Intent.ACTION_DIAL);
-            i.setData(Uri.parse("tel:1234567890"));
-            startActivity(i);
-        });
+    public void fun(View view) {
+        Intent intent = new Intent(Intent.ACTION_DIAL);
+        intent.setData(Uri.parse("tel:1234567897"));
+        startActivity(intent);
     }
 }
