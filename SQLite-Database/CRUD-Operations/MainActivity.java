@@ -1,6 +1,7 @@
-package com.khalid.database;
+﻿package com.khalid.database;
 
 import android.os.Bundle;
+import android.content.ContentValues;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.widget.Button;
@@ -33,114 +34,160 @@ public class MainActivity extends AppCompatActivity {
 
         db = openOrCreateDatabase("StuDB", MODE_PRIVATE, null);
 
-        db.execSQL("CREATE TABLE IF NOT EXISTS Stu " +
-                "(id INTEGER PRIMARY KEY AUTOINCREMENT, " +
-                "name TEXT, age INTEGER)");
+        db.execSQL(
+            "CREATE TABLE IF NOT EXISTS Stu (" +
+            "id INTEGER PRIMARY KEY AUTOINCREMENT, " +
+            "name TEXT, age INTEGER)"
+        );
 
-        // INSERT
         insbtn.setOnClickListener(v -> {
             String name = et2.getText().toString().trim();
-            String age = et3.getText().toString().trim();
+            String ageText = et3.getText().toString().trim();
 
-            if (name.isEmpty() || age.isEmpty()) {
-                Toast.makeText(this, "Enter name and age",
-                        Toast.LENGTH_SHORT).show();
+            if (name.isEmpty() || ageText.isEmpty()) {
+                showMessage("Enter name and age");
                 return;
             }
 
             try {
-                int a = Integer.parseInt(age);
+                int age = Integer.parseInt(ageText);
 
-                db.execSQL("INSERT INTO Stu(name, age) VALUES(?, ?)",
-                        new Object[]{name, a});
+                if (age <= 0) {
+                    showMessage("Age must be greater than zero");
+                    return;
+                }
 
-                Toast.makeText(this, "Record Inserted",
-                        Toast.LENGTH_SHORT).show();
+                ContentValues values = new ContentValues();
+                values.put("name", name);
+                values.put("age", age);
 
-                et1.setText("");
-                et2.setText("");
-                et3.setText("");
+                long result = db.insert("Stu", null, values);
+
+                if (result != -1) {
+                    showMessage("Record Inserted");
+                    et1.setText("");
+                    et2.setText("");
+                    et3.setText("");
+                    displayRecords();
+                } else {
+                    showMessage("Record insertion failed");
+                }
 
             } catch (NumberFormatException e) {
-                Toast.makeText(this, "Enter valid age",
-                        Toast.LENGTH_SHORT).show();
+                showMessage("Enter valid age");
             }
         });
 
-        // DISPLAY
-        disbtn.setOnClickListener(v -> {
-            Cursor c = db.rawQuery("SELECT * FROM Stu", null);
-            StringBuilder data = new StringBuilder();
+        disbtn.setOnClickListener(v -> displayRecords());
 
-            if (c.moveToFirst()) {
-                do {
-                    data.append("ID: ").append(c.getInt(0))
-                        .append("\nName: ").append(c.getString(1))
-                        .append("\nAge: ").append(c.getInt(2))
-                        .append("\n\n");
-                } while (c.moveToNext());
-            } else {
-                data.append("No Records Found");
-            }
-
-            c.close();
-            tv.setText(data.toString());
-        });
-
-        // UPDATE
         upbtn.setOnClickListener(v -> {
             String id = et1.getText().toString().trim();
             String name = et2.getText().toString().trim();
-            String age = et3.getText().toString().trim();
+            String ageText = et3.getText().toString().trim();
 
-            if (id.isEmpty() || name.isEmpty() || age.isEmpty()) {
-                Toast.makeText(this, "Enter ID, name and age",
-                        Toast.LENGTH_SHORT).show();
+            if (id.isEmpty() || name.isEmpty() || ageText.isEmpty()) {
+                showMessage("Enter ID, name and age");
                 return;
             }
 
             try {
-                int i = Integer.parseInt(id);
-                int a = Integer.parseInt(age);
+                int studentId = Integer.parseInt(id);
+                int age = Integer.parseInt(ageText);
 
-                db.execSQL("UPDATE Stu SET name=?, age=? WHERE id=?",
-                        new Object[]{name, a, i});
+                if (studentId <= 0 || age <= 0) {
+                    showMessage("Enter valid ID and positive age");
+                    return;
+                }
 
-                Toast.makeText(this, "Record Updated",
-                        Toast.LENGTH_SHORT).show();
+                ContentValues values = new ContentValues();
+                values.put("name", name);
+                values.put("age", age);
+
+                int rows = db.update(
+                    "Stu",
+                    values,
+                    "id=?",
+                    new String[]{String.valueOf(studentId)}
+                );
+
+                if (rows > 0) {
+                    showMessage("Record Updated");
+                    et1.setText("");
+                    et2.setText("");
+                    et3.setText("");
+                    displayRecords();
+                } else {
+                    showMessage("Record not found");
+                }
 
             } catch (NumberFormatException e) {
-                Toast.makeText(this, "Enter valid ID and age",
-                        Toast.LENGTH_SHORT).show();
+                showMessage("Enter valid ID and age");
             }
         });
 
-        // DELETE
         delbtn.setOnClickListener(v -> {
             String id = et1.getText().toString().trim();
 
             if (id.isEmpty()) {
-                Toast.makeText(this, "Enter student ID",
-                        Toast.LENGTH_SHORT).show();
+                showMessage("Enter student ID");
                 return;
             }
 
             try {
-                int i = Integer.parseInt(id);
+                int studentId = Integer.parseInt(id);
 
-                db.execSQL("DELETE FROM Stu WHERE id=?",
-                        new Object[]{i});
+                if (studentId <= 0) {
+                    showMessage("Enter valid student ID");
+                    return;
+                }
 
-                Toast.makeText(this, "Record Deleted",
-                        Toast.LENGTH_SHORT).show();
+                int rows = db.delete(
+                    "Stu",
+                    "id=?",
+                    new String[]{String.valueOf(studentId)}
+                );
 
-                et1.setText("");
+                if (rows > 0) {
+                    showMessage("Record Deleted");
+                    et1.setText("");
+                    displayRecords();
+                } else {
+                    showMessage("Record not found");
+                }
 
             } catch (NumberFormatException e) {
-                Toast.makeText(this, "Enter valid ID",
-                        Toast.LENGTH_SHORT).show();
+                showMessage("Enter valid ID");
             }
         });
+
+        displayRecords();
+    }
+
+    private void displayRecords() {
+        Cursor cursor = db.rawQuery(
+            "SELECT * FROM Stu ORDER BY id",
+            null
+        );
+
+        StringBuilder data = new StringBuilder();
+
+        if (cursor.moveToFirst()) {
+            do {
+                data.append("ID: ").append(cursor.getInt(0))
+                    .append("\nName: ").append(cursor.getString(1))
+                    .append("\nAge: ").append(cursor.getInt(2))
+                    .append("\n\n");
+            } while (cursor.moveToNext());
+        } else {
+            data.append("No Records Found");
+        }
+
+        cursor.close();
+        tv.setText(data.toString());
+    }
+
+    private void showMessage(String message) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
     }
 
     @Override
