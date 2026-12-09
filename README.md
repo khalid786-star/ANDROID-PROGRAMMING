@@ -9,15 +9,12 @@ This repository contains 61 practical folders covering Android application devel
 ## 📚 Practical Categories
 
 1. Activity and Intent
-2. Android File Storage
-3. Android Services and Communication
-4. Android UI and Layouts
-5. Application Components
-6. Application Deployment
-7. Event Handling and UI Controls
-8. Images and Dialogs
-9. Menus
-10. SQLite Database
+2. Android UI and Layouts
+3. Application Deployment
+4. Event Handling and UI Controls
+5. Images and Dialogs
+6. Menus
+7. SQLite Database
 
 ## 💻 Technologies Used
 
